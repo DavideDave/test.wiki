@@ -1,0 +1,3 @@
+alberto464, puoi scrivermi all'indirizzo dmarcon977@gmail.com? vorrei chiederti informazioni sull'errore 500 che ti dava mautic con il tracking pixel...
+
+Hi, if you are not italian, there is the english version of the previous message. Pls contact me on dmarcon977@gmail.com. I need some information about the error 500 that you found with the tracking pixel of mautic. thanks 
